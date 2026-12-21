@@ -17,4 +17,4 @@
 - [Cinema receita](https://github.com/pcauhi/cinema-receita) — A Claude skill that turns a selfie and recipe into a cinematic cooking video prompt. *(Archived)*
 - [Orca Hairline Theme](https://github.com/pcauhi/orca-hairline-theme) — A near-black theme with hairline borders for Orca. *(Archived)*
 ---
-[LinkedIn](https://www.linkedin.com/in/paulocauhi/) · [X](https://x.com/pcauhi)
+[LinkedIn](https://www.linkedin.com/in/paulocauhi/) · [X](https://x.com/pcauhi) · [Instagram](https://www.instagram.com/cauhi/) · [Website](https://cauhi.com)
