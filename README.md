@@ -6,15 +6,15 @@
 
 ## Projects
 
-- [Belowdeck](https://github.com/pcauhi/belowdeck) — Lima VMs, Docker containers, launchd jobs and ports in one macOS menu bar app.
-- [Glowdeck](https://github.com/pcauhi/glowdeck) — Control lights from a macOS menu bar app, including Hue, LIFX, WLED and Home Assistant.
-- [Cauhi Screensaver](https://github.com/pcauhi/cauhi-screensaver) — The binary background from cauhi.com as a macOS screensaver, with Light and Dark modes.
-- [Falatu Claude plugin](https://github.com/pcauhi/falatu-claude-plugin) — Falatu.ai skills and an MCP connector for Claude.
+- <img src="https://raw.githubusercontent.com/pcauhi/belowdeck/main/docs/images/icon.png" width="24" alt="Belowdeck icon"> [Belowdeck](https://github.com/pcauhi/belowdeck) — Lima VMs, Docker containers, launchd jobs and ports in one macOS menu bar app.
+- <img src="https://raw.githubusercontent.com/pcauhi/glowdeck/main/docs/icon.png" width="24" alt="Glowdeck icon"> [Glowdeck](https://github.com/pcauhi/glowdeck) — Control lights from a macOS menu bar app, including Hue, LIFX, WLED and Home Assistant.
+- 🖥️ [Cauhi Screensaver](https://github.com/pcauhi/cauhi-screensaver) — The binary background from cauhi.com as a macOS screensaver, with Light and Dark modes.
+- 🔌 [Falatu Claude plugin](https://github.com/pcauhi/falatu-claude-plugin) — Falatu.ai skills and an MCP connector for Claude.
 ## More projects
 
-- [Bolo de camadas](https://github.com/pcauhi/bolo-de-camadas) — A Claude Code skill for layered reels with Remotion. *(Archived)*
-- [Efeitos](https://github.com/pcauhi/efeitos) — 45 video effects for Claude, in Portuguese. *(Archived)*
-- [Cinema receita](https://github.com/pcauhi/cinema-receita) — A Claude skill that turns a selfie and recipe into a cinematic cooking video prompt. *(Archived)*
-- [Orca Hairline Theme](https://github.com/pcauhi/orca-hairline-theme) — A near-black theme with hairline borders for Orca. *(Archived)*
+- 🎂 [Bolo de camadas](https://github.com/pcauhi/bolo-de-camadas) — A Claude Code skill for layered reels with Remotion. *(Archived)*
+- ✨ [Efeitos](https://github.com/pcauhi/efeitos) — 45 video effects for Claude, in Portuguese. *(Archived)*
+- 🎬 [Cinema receita](https://github.com/pcauhi/cinema-receita) — A Claude skill that turns a selfie and recipe into a cinematic cooking video prompt. *(Archived)*
+- 🎨 [Orca Hairline Theme](https://github.com/pcauhi/orca-hairline-theme) — A near-black theme with hairline borders for Orca. *(Archived)*
 ---
 [LinkedIn](https://www.linkedin.com/in/paulocauhi/) · [X](https://x.com/pcauhi) · [Instagram](https://www.instagram.com/cauhi/) · [Website](https://cauhi.com)
